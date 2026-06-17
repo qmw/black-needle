@@ -1,0 +1,77 @@
+---
+import "../styles/global.css";
+interface Props { title?: string; description?: string; }
+const { title = "Black Needle — Studio Tatuażu Warszawa", description = "Black Needle to mroczne studio tatuażu w Warszawie. Specjalizujemy się w realizmie, blackwork, fine line i geometrii. Umów konsultację." } = Astro.props;
+---
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="antialiased">
+    <slot />
+    <script>
+      // Scroll reveal
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add("is-visible");
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll(".reveal, .reveal-left, .reveal-right, .reveal-stagger").forEach((el) => io.observe(el));
+
+      // Nav scroll state
+      const nav = document.getElementById("nav");
+      if (nav) {
+        const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 40);
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+      }
+
+      // Mobile menu toggle
+      const burger = document.getElementById("burger");
+      const mobileMenu = document.getElementById("mobile-menu");
+      burger?.addEventListener("click", () => mobileMenu?.classList.toggle("hidden"));
+      mobileMenu?.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => mobileMenu?.classList.add("hidden")));
+
+      // FAQ accordion — smooth toggle
+      document.querySelectorAll(".faq-item").forEach((item) => {
+        item.addEventListener("toggle", (e) => {
+          if ((e.target as HTMLDetailsElement).open) {
+            document.querySelectorAll(".faq-item[open]").forEach((other) => {
+              if (other !== e.target) (other as HTMLDetailsElement).open = false;
+            });
+          }
+        });
+      });
+
+      // Gallery filter
+      const filterBtns = document.querySelectorAll("[data-filter]");
+      const galleryItems = document.querySelectorAll("[data-style]");
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const filter = btn.getAttribute("data-filter");
+          filterBtns.forEach((b) => b.classList.remove("active-filter"));
+          btn.classList.add("active-filter");
+          galleryItems.forEach((item) => {
+            const el = item as HTMLElement;
+            if (filter === "all" || el.dataset.style === filter) {
+              el.style.display = "block";
+            } else {
+              el.style.display = "none";
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
