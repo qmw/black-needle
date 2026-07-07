@@ -19,7 +19,7 @@ Strona-wizytówka fikcyjnego studia tatuażu artystycznego **Black Needle** z Wa
 6. **Galeria prac** — siatka z filtrowaniem po stylu
 7. **Proces i FAQ** — 4-kroki + accordion
 8. **Rezerwacja** — formularz + dane kontaktowe + mapa OSM (iframe)
-9. **Footer** — nawigacja, dane, credit stronainternetowa.biz
+9. **Footer** — nawigacja, dane, credit 100strona.pl
 
 ## Stack
 
