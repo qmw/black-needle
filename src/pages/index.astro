@@ -15,28 +15,28 @@ const artists = [
     name: "Marek 'Crow' Nowicki",
     spec: "Realizm czarno-szary, Portret",
     exp: "12 lat doświadczenia",
-    img: "https://images.unsplash.com/photo-1590086782957-93c06ef21604?auto=format&fit=crop&w=600&q=80",
+    img: "https://images.unsplash.com/photo-1614117044702-90d28b04fdbc?auto=format&fit=crop&w=600&q=80",
     ig: "@crow.ink",
   },
   {
     name: "Agata Wrona",
     spec: "Fine Line, Botanika, Minimalizm",
     exp: "8 lat doświadczenia",
-    img: "https://images.unsplash.com/photo-1614786269829-d24616faf56d?auto=format&fit=crop&w=600&q=80",
+    img: "https://images.unsplash.com/photo-1612374580104-15a33b0096d0?auto=format&fit=crop&w=600&q=80",
     ig: "@agata.fineline",
   },
   {
     name: "Piotr 'Venom' Kruk",
     spec: "Blackwork, Geometria, Neo-tribal",
     exp: "10 lat doświadczenia",
-    img: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80",
+    img: "https://images.unsplash.com/photo-1602909168305-2421a696ea7e?auto=format&fit=crop&w=600&q=80",
     ig: "@venom.blackwork",
   },
   {
     name: "Kamila Dąbrowska",
     spec: "Kolor, Japońskie, New School",
     exp: "7 lat doświadczenia",
-    img: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=600&q=80",
+    img: "https://images.unsplash.com/photo-1761957367473-2d71f8a26ca0?auto=format&fit=crop&w=600&q=80",
     ig: "@kamila.colorink",
   },
 ];
@@ -45,48 +45,48 @@ const styles = [
   {
     name: "Realizm",
     desc: "Hiperrealistyczne portrety i sceny wymagające mistrzowskiego opanowania gradientu i detalu. Nasze specjalizacja.",
-    img: "https://images.unsplash.com/photo-1568515387631-8b650bbcdb90?auto=format&fit=crop&w=800&q=80",
+    img: "https://images.unsplash.com/photo-1522687533888-1078974f88ec?auto=format&fit=crop&w=800&q=80",
     slug: "realizm",
   },
   {
     name: "Blackwork",
     desc: "Odważne, monumentalne kompozycje w czystej czerni. Geometria, wzory plemienne i abstrakcja.",
-    img: "https://images.unsplash.com/photo-1598970434795-0c54fe7c0648?auto=format&fit=crop&w=800&q=80",
+    img: "https://images.unsplash.com/photo-1557130641-1b14718f096a?auto=format&fit=crop&w=800&q=80",
     slug: "blackwork",
   },
   {
     name: "Fine Line",
     desc: "Subtelne, ultracienkie linie — botanika, ilustracja, minimalizm. Precyzja na granicy możliwości.",
-    img: "https://images.unsplash.com/photo-1612521564730-62fc7691cd85?auto=format&fit=crop&w=800&q=80",
+    img: "https://images.unsplash.com/photo-1585745422697-1b42b98aac14?auto=format&fit=crop&w=800&q=80",
     slug: "fine-line",
   },
   {
     name: "Kolor",
     desc: "Eksplozja pigmentu — japońskie, new school, akwarela. Wibrujące barwy z najwyższej półki.",
-    img: "https://images.unsplash.com/photo-1590086782792-42dd2350140d?auto=format&fit=crop&w=800&q=80",
+    img: "https://images.unsplash.com/photo-1778837224447-8f3b265035eb?auto=format&fit=crop&w=800&q=80",
     slug: "kolor",
   },
   {
     name: "Geometria",
     desc: "Matematyczna perfekcja wzorów, mandale, sacred geometry. Precyzja i symetria jako sztuka.",
-    img: "https://images.unsplash.com/photo-1578301978162-7aae4d755744?auto=format&fit=crop&w=800&q=80",
+    img: "https://images.unsplash.com/photo-1588417490413-57973b627712?auto=format&fit=crop&w=800&q=80",
     slug: "geometria",
   },
 ];
 
 const galleryPhotos = [
-  { img: "https://images.unsplash.com/photo-1568515387631-8b650bbcdb90?auto=format&fit=crop&w=600&q=80", style: "realizm", size: "large" },
-  { img: "https://images.unsplash.com/photo-1598970434795-0c54fe7c0648?auto=format&fit=crop&w=600&q=80", style: "blackwork", size: "small" },
-  { img: "https://images.unsplash.com/photo-1612521564730-62fc7691cd85?auto=format&fit=crop&w=600&q=80", style: "fine-line", size: "small" },
-  { img: "https://images.unsplash.com/photo-1590086782792-42dd2350140d?auto=format&fit=crop&w=600&q=80", style: "kolor", size: "large" },
-  { img: "https://images.unsplash.com/photo-1578301978162-7aae4d755744?auto=format&fit=crop&w=600&q=80", style: "geometria", size: "small" },
-  { img: "https://images.unsplash.com/photo-1590086782957-93c06ef21604?auto=format&fit=crop&w=600&q=80", style: "realizm", size: "small" },
-  { img: "https://images.unsplash.com/photo-1611695434398-4f4b330623e4?auto=format&fit=crop&w=600&q=80", style: "blackwork", size: "small" },
-  { img: "https://images.unsplash.com/photo-1520637836862-4d197d17c93a?auto=format&fit=crop&w=600&q=80", style: "kolor", size: "small" },
-  { img: "https://images.unsplash.com/photo-1597239450996-ea7c2c564412?auto=format&fit=crop&w=600&q=80", style: "fine-line", size: "large" },
-  { img: "https://images.unsplash.com/photo-1536329583941-14287ec6fc4e?auto=format&fit=crop&w=600&q=80", style: "geometria", size: "small" },
-  { img: "https://images.unsplash.com/photo-1573496130141-209d200cebd8?auto=format&fit=crop&w=600&q=80", style: "realizm", size: "small" },
-  { img: "https://images.unsplash.com/photo-1605379399642-870262d3d051?auto=format&fit=crop&w=600&q=80", style: "blackwork", size: "small" },
+  { img: "https://images.unsplash.com/photo-1775135436883-56af5c10a476?auto=format&fit=crop&w=600&q=80", style: "realizm", size: "large" },
+  { img: "https://images.unsplash.com/photo-1561377455-190afb395ed7?auto=format&fit=crop&w=600&q=80", style: "blackwork", size: "small" },
+  { img: "https://images.unsplash.com/photo-1570168983832-8989dae1522e?auto=format&fit=crop&w=600&q=80", style: "fine-line", size: "small" },
+  { img: "https://images.unsplash.com/photo-1609566193636-b2d4a65b01ef?auto=format&fit=crop&w=600&q=80", style: "kolor", size: "large" },
+  { img: "https://images.unsplash.com/photo-1573167896560-ff15a3aa619c?auto=format&fit=crop&w=600&q=80", style: "geometria", size: "small" },
+  { img: "https://images.unsplash.com/photo-1634958086072-9afdf5531b27?auto=format&fit=crop&w=600&q=80", style: "realizm", size: "small" },
+  { img: "https://images.unsplash.com/photo-1759247943094-38c725526a5d?auto=format&fit=crop&w=600&q=80", style: "blackwork", size: "small" },
+  { img: "https://images.unsplash.com/photo-1635510236894-0c255ab893dc?auto=format&fit=crop&w=600&q=80", style: "kolor", size: "small" },
+  { img: "https://images.unsplash.com/photo-1613930082958-e52e9e62c7b5?auto=format&fit=crop&w=600&q=80", style: "fine-line", size: "large" },
+  { img: "https://images.unsplash.com/photo-1588417490421-63d4e4175f95?auto=format&fit=crop&w=600&q=80", style: "geometria", size: "small" },
+  { img: "https://images.unsplash.com/photo-1665085326630-b01fea9a613d?auto=format&fit=crop&w=600&q=80", style: "realizm", size: "small" },
+  { img: "https://images.unsplash.com/photo-1759247943324-9d84bff28bca?auto=format&fit=crop&w=600&q=80", style: "blackwork", size: "small" },
 ];
 
 const faqItems = [
@@ -177,7 +177,7 @@ const faqItems = [
     <!-- Background image container — z-0 -->
     <div class="absolute inset-0 z-0">
       <img
-        src="https://images.unsplash.com/photo-1568515387631-8b650bbcdb90?auto=format&fit=crop&w=1800&q=80"
+        src="https://images.unsplash.com/photo-1775135981378-4e7c1767436d?auto=format&fit=crop&w=1800&q=80"
         alt="Studio tatuażu Black Needle"
         class="w-full h-full object-cover opacity-40"
       />
@@ -264,7 +264,7 @@ const faqItems = [
         <div class="reveal-left order-2 lg:order-1">
           <div class="img-hover-wrap relative">
             <img
-              src="https://images.unsplash.com/photo-1598970434795-0c54fe7c0648?auto=format&fit=crop&w=800&q=80"
+              src="https://images.unsplash.com/photo-1783973190266-c5dfecc99d74?auto=format&fit=crop&w=800&q=80"
               alt="Wnętrze studia Black Needle"
               class="w-full aspect-[4/5] object-cover"
             />
@@ -453,7 +453,7 @@ const faqItems = [
             <img
               src={photo.img}
               alt={`Tatuaż - ${photo.style}`}
-              class={`w-full object-cover ${photo.size === 'large' ? 'aspect-square md:aspect-auto md:h-full' : 'aspect-square'}`}
+              class="w-full object-cover aspect-square md:aspect-auto md:h-full"
             />
             <div class="absolute inset-0 bg-[#b91c1c]/0 group-hover:bg-[#b91c1c]/20 transition-colors duration-300 flex items-center justify-center">
               <span class="font-display text-sm tracking-widest uppercase text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
